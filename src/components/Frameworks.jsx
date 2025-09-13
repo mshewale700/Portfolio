@@ -7,8 +7,7 @@ export function Frameworks() {
     "cplusplus",
     "csharp",
     "css3",
-    "dotnet",
-    "dotnetcore",
+     
     "git",
     "html5",
     "javascript",
