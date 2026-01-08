@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+
+# Location of sitemap
+Sitemap: https://mayurshewale.online/sitemap.xml
+Host: mayurshewale.online
+
+# Add Disallow: lines here if you ever want to block paths
+# Example: Disallow: /admin/
