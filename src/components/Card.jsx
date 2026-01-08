@@ -4,6 +4,7 @@ const Card = ({ style, text, image, containerRef }) => {
     <motion.img
       className="absolute w-15 cursor-grab"
       src={image}
+      alt={image ? image.split('/').pop().split('.')[0].replace(/[-_]/g, ' ') : 'image'}
       style={style}
       whileHover={{ scale: 1.05 }}
       drag

@@ -89,12 +89,17 @@ export const myProjects = [
   },
 ];
 
-export const mySocials = [
-  {
-    name: "WhatsApp",
-    href: "9970531179",
-    icon: "/assets/socials/whatsApp.svg",
-  },
+  export const mySocials = [
+    {
+      name: "WhatsApp",
+      href: "https://wa.me/919970531179",
+      icon: "/assets/socials/whatsApp.svg",
+    },  
+      {
+      name: "GitHub",
+      href: "https://github.com/mshewale700",
+      icon: "/assets/socials/git1.svg",
+    }, 
   {
     name: "Linkedin",
     href: "https://www.linkedin.com/in/mayur-shewale-9ba57025a/",
